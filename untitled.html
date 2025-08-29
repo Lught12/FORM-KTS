@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pengisian KTS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #EDE7F6;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            background-color: #FFFFFF;
+            padding: 30px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+        }
+        h2 {
+            text-align: center;
+            font-weight: bold;
+            color: #5E35B1;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        .header p {
+            color: #666;
+            font-size: 14px;
+            margin: 5px 0 20px;
+        }
+        label {
+            margin-top: 10px;
+            display: block;
+            font-weight: 600;
+        }
+        input[type="text"], input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+        .question {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Form Pengisian KTS (Kegiatan Tengah Semester)</h1>
+        <p>Mohon diisi dengan benar</p>
+    </div>
+    <form>
+        <label for="nama">Nama Lengkap *</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <div class="question">
+            <label>Kelas *</label>
+            <div id="kelas">
+                <label><input type="radio" name="kelas" value="XI-1"> XI-1</label>
+                <label><input type="radio" name="kelas" value="XI-2"> XI-2</label>
+                <label><input type="radio" name="kelas" value="XI-3"> XI-3</label>
+                <label><input type="radio" name="kelas" value="XI-4"> XI-4</label>
+                <label><input type="radio" name="kelas" value="XI-5"> XI-5</label>
+                <label><input type="radio" name="kelas" value="XI-6"> XI-6</label>
+                <label><input type="radio" name="kelas" value="XI-7"> XI-7</label>
+                <label><input type="radio" name="kelas" value="XI-8"> XI-8</label>
+                <label><input type="radio" name="kelas" value="XI-9"> XI-9</label>
+                <label><input type="radio" name="kelas" value="XI-10"> XI-10</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <label>Nomor Absen *</label>
+            <div id="absen">
+                <label><input type="radio" name="absen" value="1"> 1</label>
+                <label><input type="radio" name="absen" value="2"> 2</label>
+                <label><input type="radio" name="absen" value="3"> 3</label>
+                <label><input type="radio" name="absen" value="4"> 4</label>
+                <label><input type="radio" name="absen" value="5"> 5</label>
+                <label><input type="radio" name="absen" value="6"> 6</label>
+                <label><input type="radio" name="absen" value="7"> 7</label>
+                <label><input type="radio" name="absen" value="8"> 8</label>
+                <label><input type="radio" name="absen" value="9"> 9</label>
+                <label><input type="radio" name="absen" value="10"> 10</label>
+                <label><input type="radio" name="absen" value="11"> 11</label>
+                <label><input type="radio" name="absen" value="12"> 12</label>
+                <label><input type="radio" name="absen" value="13"> 13</label>
+                <label><input type="radio" name="absen" value="14"> 14</label>
+                <label><input type="radio" name="absen" value="15"> 15</label>
+                <label><input type="radio" name="absen" value="16"> 16</label>
+                <label><input type="radio" name="absen" value="17"> 17</label>
+                <label><input type="radio" name="absen" value="18"> 18</label>
+                <label><input type="radio" name="absen" value="19"> 19</label>
+                <label><input type="radio" name="absen" value="20"> 20</label>
+                <label><input type="radio" name="absen" value="21"> 21</label>
+                <label><input type="radio" name="absen" value="22"> 22</label>
+                <label><input type="radio" name="absen" value="23"> 23</label>
+                <label><input type="radio" name="absen" value="24"> 24</label>
+                <label><input type="radio" name="absen" value="25"> 25</label>
+                <label><input type="radio" name="absen" value="26"> 26</label>
+                <label><input type="radio" name="absen" value="27"> 27</label>
+                <label><input type="radio" name="absen" value="28"> 28</label>
+                <label><input type="radio" name="absen" value="29"> 29</label>
+                <label><input type="radio" name="absen" value="30"> 30</label>
+                <label><input type="radio" name="absen" value="31"> 31</label>
+                <label><input type="radio" name="absen" value="32"> 32</label>
+                <label><input type="radio" name="absen" value="33"> 33</label>
+                <label><input type="radio" name="absen" value="34"> 34</label>
+                <label><input type="radio" name="absen" value="35"> 35</label>
+                <label><input type="radio" name="absen" value="36"> 36</label>
+                <label><input type="radio" name="absen" value="37"> 37</label>
+                <label><input type="radio" name="absen" value="38"> 38</label>
+                <label><input type="radio" name="absen" value="39"> 39</label>
+                <label><input type="radio" name="absen" value="40"> 40</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <label>Apakah Anda diizinkan mengikuti program KTS? *</label>
+            <label><input type="radio" name="program_kts" value="ya"> Ya</label>
+            <label><input type="radio" name="program_kts" value="tidak"> Tidak</label>
+        </div>
+
+        <input type="submit" value="Kirim">
+    </form>
+</div>
+
+</body>
+</html>
